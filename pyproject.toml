@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freepipe"
+version = "0.1.0"
+description = "Slow, patient, checkpointed batch pipelines on OpenRouter free models (stdlib only)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+freepipe = "freepipe.cli:main"
+
+[tool.setuptools]
+packages = ["freepipe", "freepipe.adapters"]
